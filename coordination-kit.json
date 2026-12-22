@@ -1,0 +1,21 @@
+{
+  "schema": 3,
+  "apps": {
+    "pi-workspace": {
+      "short": "pi",
+      "path": "."
+    },
+    "pi-roam-context-autocompact": {
+      "short": "compact",
+      "path": "../pi-roam-context-autocompact"
+    },
+    "pi-roam-llama-cpp": {
+      "short": "llama",
+      "path": "../pi-roam-llama-cpp"
+    },
+    "pi-roam-whisper-dictation": {
+      "short": "whisper",
+      "path": "../pi-roam-whisper-dictation"
+    }
+  }
+}
