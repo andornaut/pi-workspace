@@ -12,12 +12,14 @@ Pi Workspace coordinates the Pi Roam plugin projects below and runs on
 
 ## Projects
 
-| Plugin                                                                                  | Description                                                  |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact) | Catalog-aware, advisory context compaction                   |
-| [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                     | Live llama.cpp router models for Pi Roam                     |
-| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Provider-scoped ModelPicker filters for stock Pi Roam 1.11.0 |
-| [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)     | Dictation using a Wyoming Faster Whisper server              |
+| Plugin                                                                                      | Description                                                       |
+| ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact)     | Catalog-aware, advisory context compaction                        |
+| [pi-roam-installation-settings](https://github.com/andornaut/pi-roam-installation-settings) | Central Installation Settings app for Pi Roam plugins             |
+| [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                         | Live llama.cpp router models for Pi Roam                          |
+| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)                   | Provider-scoped ModelPicker filters for stock Pi Roam 1.11.0      |
+| [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                             | Mirrors Pi Roam's model and compaction settings into the `pi` CLI |
+| [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)         | Dictation using a Wyoming Faster Whisper server                   |
 
 ## Get started
 

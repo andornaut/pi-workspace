@@ -24,6 +24,10 @@
     "pi-roam-installation-settings": {
       "short": "settings",
       "path": "../pi-roam-installation-settings"
+    },
+    "pi-roam-pi-sync": {
+      "short": "sync",
+      "path": "../pi-roam-pi-sync"
     }
   }
 }
