@@ -13,6 +13,10 @@
       "short": "llama",
       "path": "../pi-roam-llama-cpp"
     },
+    "pi-roam-model-filter": {
+      "short": "filter",
+      "path": "../pi-roam-model-filter"
+    },
     "pi-roam-whisper-dictation": {
       "short": "whisper",
       "path": "../pi-roam-whisper-dictation"
