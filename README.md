@@ -3,8 +3,6 @@
 Pi Workspace coordinates the Pi Roam plugin projects below and runs on
 [Workspace Kit](https://github.com/andornaut/workspace-kit) and
 [Coordination Kit](https://github.com/andornaut/coordination-kit).
-[Delivery Kit](https://github.com/andornaut/delivery-kit) is an optional add-on
-for scheduled, checked delivery.
 
 | You want                                                         | Install                                |
 | ---------------------------------------------------------------- | -------------------------------------- |
@@ -37,11 +35,3 @@ Workspace Kit's
 [getting started](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/getting-started.md)
 and [operations](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/operations.md)
 cover sessions.
-
-## Delivery
-
-No delivery apps are configured, so no Delivery Kit runner runs. The package
-remains installed only because Workspace Kit 10.1.0 requires it, and will be
-removed after a release that makes it optional is published and approved for
-installation. Push to `main` with Git, then
-[close the work item](https://github.com/andornaut/coordination-kit/blob/main/docs/guides/standalone.md).
