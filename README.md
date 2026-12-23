@@ -29,6 +29,8 @@ npm start -- --harness pi-roam               # create each crew's session
 npm start                                    # later: resume them
 npm stop
 npm run check                                # verify the configuration
+npm run format                               # write Prettier formatting
+npm run lint                                 # check Prettier formatting
 ```
 
 Workspace Kit's
