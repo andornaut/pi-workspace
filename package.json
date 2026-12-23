@@ -3,7 +3,7 @@
   "private": true,
   "devDependencies": {
     "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v29.0.0/coordination-kit-29.0.0.tgz",
-    "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v29.0.0/delivery-kit-29.0.0.tgz",
+    "@andornaut/delivery-kit": "https://github.com/andornaut/delivery-kit/releases/download/v29.1.0/delivery-kit-29.1.0.tgz",
     "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v9.0.0/workspace-kit-9.0.0.tgz"
   },
   "scripts": {
