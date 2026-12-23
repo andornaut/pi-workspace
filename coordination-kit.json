@@ -20,6 +20,10 @@
     "pi-roam-whisper-dictation": {
       "short": "whisper",
       "path": "../pi-roam-whisper-dictation"
+    },
+    "pi-roam-installation-settings": {
+      "short": "settings",
+      "path": "../pi-roam-installation-settings"
     }
   }
 }
