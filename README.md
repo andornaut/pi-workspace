@@ -29,6 +29,7 @@ npm start -- --harness pi-roam               # create each crew's session
 npm start                                    # later: resume them
 npm stop
 npm run check                                # verify the configuration
+make check                                   # lint Markdown, formatting and shell scripts in containers
 npm run format                               # write Prettier formatting
 npm run lint                                 # check Prettier formatting
 ```
