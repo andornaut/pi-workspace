@@ -36,6 +36,10 @@
     "pi-subagents": {
       "short": "subagent",
       "path": "../pi-subagents"
+    },
+    "pi-vibe-acp": {
+      "short": "acp",
+      "path": "../pi-vibe-acp"
     }
   }
 }
