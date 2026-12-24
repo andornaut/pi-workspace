@@ -1,6 +1,6 @@
 # Pi Workspace
 
-Pi Workspace coordinates the Pi Roam plugin projects below and runs on
+Pi Workspace coordinates the Pi and Pi Roam plugin projects below and runs on
 [Workspace Kit](https://github.com/andornaut/workspace-kit) and
 [Coordination Kit](https://github.com/andornaut/coordination-kit).
 
@@ -19,6 +19,7 @@ Pi Workspace coordinates the Pi Roam plugin projects below and runs on
 | [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                         | Live llama.cpp router models for Pi Roam                          |
 | [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)                   | Provider-scoped ModelPicker filters for stock Pi Roam 1.11.0      |
 | [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                             | Mirrors Pi Roam's model and compaction settings into the `pi` CLI |
+| [pi-subagents](https://github.com/andornaut/pi-subagents)                                   | Hardened in-process subagents for the Pi CLI                      |
 | [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)         | Dictation using a Wyoming Faster Whisper server                   |
 
 ## Get started

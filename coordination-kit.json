@@ -28,6 +28,10 @@
     "pi-roam-pi-sync": {
       "short": "sync",
       "path": "../pi-roam-pi-sync"
+    },
+    "pi-subagents": {
+      "short": "subagent",
+      "path": "../pi-subagents"
     }
   }
 }
