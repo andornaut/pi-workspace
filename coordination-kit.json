@@ -23,7 +23,7 @@
     },
     "pi-roam-plugin-settings": {
       "short": "settings",
-      "path": "../pi-roam-installation-settings"
+      "path": "../pi-roam-plugin-settings"
     },
     "pi-roam-pi-sync": {
       "short": "sync",
