@@ -34,7 +34,8 @@ jobs:
     timeout-minutes: 10
     container:
       image: node:24.24.0
-      options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --security-opt no-new-privileges
+      # Root needs DAC_OVERRIDE to write the host-owned runner state directory.
+      options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --cap-add DAC_OVERRIDE --security-opt no-new-privileges
     steps:
       - name: Checkout workspace
         uses: actions/checkout@v7.0.1
