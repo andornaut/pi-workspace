@@ -1,15 +1,5 @@
 {
-  "schema": 6,
+  "schema": 7,
   "tmuxSessionSuffix": "pi",
-  "harnesses": {
-    "claude": {
-      "mode": "bypass"
-    },
-    "codex": {
-      "mode": "bypass"
-    },
-    "mistral": {
-      "mode": "bypass"
-    }
-  }
+  "mode": "bypass"
 }
