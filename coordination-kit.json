@@ -21,7 +21,7 @@
       "short": "whisper",
       "path": "../pi-roam-whisper-dictation"
     },
-    "pi-roam-installation-settings": {
+    "pi-roam-plugin-settings": {
       "short": "settings",
       "path": "../pi-roam-installation-settings"
     },
