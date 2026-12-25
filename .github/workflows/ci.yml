@@ -12,8 +12,7 @@ jobs:
   lint:
     name: Lint
     runs-on: ubuntu-latest
-    # Capped well under the six-hour default: nothing here runs longer than
-    # a few minutes, so a job still going at ten has hung rather than failed.
+    # A job still going at ten minutes has hung rather than failed; the default cap is six hours.
     timeout-minutes: 10
     steps:
       - name: Checkout code
@@ -28,3 +27,108 @@ jobs:
 
       - name: Run checks
         run: make check
+
+  configuration:
+    name: Configuration
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container:
+      image: node:24.24.0
+      options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --security-opt no-new-privileges
+    steps:
+      - name: Checkout workspace
+        uses: actions/checkout@v7.0.1
+        with:
+          path: pi-workspace
+          # Pull-request checkouts need origin/main beside the merge ref.
+          fetch-depth: 0
+          persist-credentials: false
+
+      # workspace-kit check reads every sibling at ../NAME. Set
+      # WORKSPACE_READ_TOKEN to a read-only token when a sibling is private.
+      - name: Checkout pi-roam-context-autocompact
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-context-autocompact
+          path: pi-roam-context-autocompact
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-llama-cpp
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-llama-cpp
+          path: pi-roam-llama-cpp
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-model-filter
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-model-filter
+          path: pi-roam-model-filter
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-whisper-dictation
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-whisper-dictation
+          path: pi-roam-whisper-dictation
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-plugin-settings
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-plugin-settings
+          path: pi-roam-plugin-settings
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-pi-sync
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-pi-sync
+          path: pi-roam-pi-sync
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-roam-vibe-acp
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-vibe-acp
+          path: pi-roam-vibe-acp
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-subagents
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-subagents
+          path: pi-subagents
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      - name: Checkout pi-vibe-acp
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-vibe-acp
+          path: pi-vibe-acp
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
+      # Coordination Kit resolves each default branch through origin/HEAD.
+      - name: Set default branch refs
+        run: |
+          for directory in pi-*; do
+            git -C "$directory" remote set-head origin main
+          done
+
+      - name: Install workspace kits
+        working-directory: pi-workspace
+        run: npm ci --ignore-scripts --no-audit --no-fund --maxsockets=1
+
+      - name: Check workspace configuration
+        working-directory: pi-workspace
+        run: npm run check
