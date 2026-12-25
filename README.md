@@ -12,17 +12,17 @@ Pi Workspace coordinates the Pi CLI and Pi Roam projects below and runs on
 
 ## Projects
 
-| Project                                                                                 | Description                                                        |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact) | Catalog-aware, advisory context compaction                         |
-| [pi-roam-plugin-settings](https://github.com/andornaut/pi-roam-plugin-settings)         | Central plugin settings app for Pi Roam plugins                    |
-| [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                     | Live llama.cpp router models for Pi Roam                           |
-| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Provider-scoped ModelPicker filters                                |
-| [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                         | Syncs Pi Roam's model, filter, compaction and MCP settings to `pi` |
-| [pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp)                       | Mistral Vibe models over ACP                                       |
-| [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)     | Dictation using a Wyoming Faster Whisper server                    |
-| [pi-subagents](https://github.com/andornaut/pi-subagents)                               | Hardened in-process subagents for the Pi CLI                       |
-| [pi-vibe-acp](https://github.com/andornaut/pi-vibe-acp)                                 | Mistral Vibe provider for the Pi CLI, shared with pi-roam-vibe-acp |
+| Project                                                                                 | Description                                                                                                                           |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact) | Pi Roam plugin that compacts long conversations in the background, with limits scaled to each model's context window.                 |
+| [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                     | Pi Roam plugin that offers the live models of a llama.cpp router.                                                                     |
+| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Pi Roam plugin that shortens the model picker with latest-version, exclusion and allowlist rules for each provider.                   |
+| [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                         | Pi Roam plugin that mirrors model, filter, compaction and MCP server settings into the pi CLI.                                        |
+| [pi-roam-plugin-settings](https://github.com/andornaut/pi-roam-plugin-settings)         | Pi Roam plugin that shows the settings of every plugin in one app.                                                                    |
+| [pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp)                       | Pi Roam plugin that adds Mistral Vibe's models over the Agent Client Protocol, with Pi Roam's own tools and approvals.                |
+| [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)     | Pi Roam plugin that adds dictation to the composer through a Wyoming Faster Whisper server.                                           |
+| [pi-subagents](https://github.com/andornaut/pi-subagents)                               | Pi extension that runs subagents in-process, with trusted project resources and bounded execution. Fork of @gotgenes/pi-subagents.    |
+| [pi-vibe-acp](https://github.com/andornaut/pi-vibe-acp)                                 | Pi extension that adds Mistral Vibe's models and a delegation tool over the Agent Client Protocol. Fork of @juanbenjumea/pi-vibe-acp. |
 
 ## Plugin runtime requirement
 
