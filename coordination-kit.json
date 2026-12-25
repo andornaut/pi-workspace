@@ -29,9 +29,9 @@
       "short": "sync",
       "path": "../pi-roam-pi-sync"
     },
-    "pi-roam-vibe": {
+    "pi-roam-vibe-acp": {
       "short": "vibe",
-      "path": "../pi-roam-vibe"
+      "path": "../pi-roam-vibe-acp"
     },
     "pi-subagents": {
       "short": "subagent",
