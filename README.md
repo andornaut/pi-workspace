@@ -17,12 +17,16 @@ Pi Workspace coordinates the Pi CLI and Pi Roam projects below and runs on
 | [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact) | Catalog-aware, advisory context compaction                         |
 | [pi-roam-plugin-settings](https://github.com/andornaut/pi-roam-plugin-settings)         | Central plugin settings app for Pi Roam plugins                    |
 | [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                     | Live llama.cpp router models for Pi Roam                           |
-| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Provider-scoped ModelPicker filters for stock Pi Roam 1.11.0       |
+| [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Provider-scoped ModelPicker filters                                |
 | [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                         | Syncs Pi Roam's model, filter, compaction and MCP settings to `pi` |
 | [pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp)                       | Mistral Vibe models over ACP                                       |
 | [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)     | Dictation using a Wyoming Faster Whisper server                    |
 | [pi-subagents](https://github.com/andornaut/pi-subagents)                               | Hardened in-process subagents for the Pi CLI                       |
 | [pi-vibe-acp](https://github.com/andornaut/pi-vibe-acp)                                 | Mistral Vibe provider for the Pi CLI, shared with pi-roam-vibe-acp |
+
+## Plugin runtime requirement
+
+Plugins distributed through [pi.dev](https://pi.dev) must run on stock Pi or stock Pi Roam using only public APIs. They must not require changes to Pi or Pi Roam core or a core fork.
 
 ## Get started
 
