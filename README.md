@@ -1,6 +1,6 @@
 # Pi Workspace
 
-Pi Workspace coordinates the Pi and Pi Roam plugin projects below and runs on
+Pi Workspace coordinates the Pi CLI and Pi Roam projects below and runs on
 [Workspace Kit](https://github.com/andornaut/workspace-kit) and
 [Coordination Kit](https://github.com/andornaut/coordination-kit).
 
@@ -12,13 +12,13 @@ Pi Workspace coordinates the Pi and Pi Roam plugin projects below and runs on
 
 ## Projects
 
-| Plugin                                                                                  | Description                                                        |
+| Project                                                                                 | Description                                                        |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | [pi-roam-context-autocompact](https://github.com/andornaut/pi-roam-context-autocompact) | Catalog-aware, advisory context compaction                         |
-| [pi-roam-plugin-settings](https://github.com/andornaut/pi-roam-installation-settings)   | Central plugin settings app for Pi Roam plugins                    |
+| [pi-roam-plugin-settings](https://github.com/andornaut/pi-roam-plugin-settings)         | Central plugin settings app for Pi Roam plugins                    |
 | [pi-roam-llama-cpp](https://github.com/andornaut/pi-roam-llama-cpp)                     | Live llama.cpp router models for Pi Roam                           |
 | [pi-roam-model-filter](https://github.com/andornaut/pi-roam-model-filter)               | Provider-scoped ModelPicker filters for stock Pi Roam 1.11.0       |
-| [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                         | Mirrors Pi Roam's model and compaction settings into the `pi` CLI  |
+| [pi-roam-pi-sync](https://github.com/andornaut/pi-roam-pi-sync)                         | Syncs Pi Roam's model, filter, compaction and MCP settings to `pi` |
 | [pi-roam-vibe-acp](https://github.com/andornaut/pi-roam-vibe-acp)                       | Mistral Vibe models over ACP                                       |
 | [pi-roam-whisper-dictation](https://github.com/andornaut/pi-roam-whisper-dictation)     | Dictation using a Wyoming Faster Whisper server                    |
 | [pi-subagents](https://github.com/andornaut/pi-subagents)                               | Hardened in-process subagents for the Pi CLI                       |
@@ -30,9 +30,9 @@ Clone the projects beside this repository and use the Node version in `.nvmrc`.
 
 ```sh
 npm ci --ignore-scripts && npm run prepare   # install, then set up the git hook
-npm start -- --harness pi-roam               # create each crew's session
+npm start -- --harness pi-roam               # create missing Pi Roam sessions
 npm start                                    # later: resume them
-npm stop
+npm stop                                     # stop all sessions and pause workspace wakes
 npm run check                                # verify the configuration
 make check                                   # lint Markdown, formatting and shell scripts in containers
 npm run format                               # write Prettier formatting
