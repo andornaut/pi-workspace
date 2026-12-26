@@ -2,16 +2,15 @@
   "name": "pi-workspace",
   "private": true,
   "scripts": {
-    "check": "workspace-kit check",
+    "check": "coordination-kit check",
     "format": "prettier --write .",
     "lint": "prettier --check .",
-    "start": "workspace-kit start",
-    "stop": "workspace-kit stop --all",
+    "start": "coordination-kit session start",
+    "stop": "coordination-kit session stop --all",
     "prepare": "husky"
   },
   "devDependencies": {
-    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v33.0.0/coordination-kit-33.0.0.tgz",
-    "@andornaut/workspace-kit": "https://github.com/andornaut/workspace-kit/releases/download/v12.1.0/workspace-kit-12.1.0.tgz",
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v0.37.0/coordination-kit-0.37.0.tgz",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "markdownlint-cli2": "0.25.0",

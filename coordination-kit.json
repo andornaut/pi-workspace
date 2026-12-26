@@ -1,6 +1,6 @@
 {
-  "schema": 3,
-  "apps": {
+  "schema": 4,
+  "projects": {
     "pi-workspace": {
       "short": "pi",
       "path": "."
@@ -41,5 +41,9 @@
       "short": "acp",
       "path": "../pi-vibe-acp"
     }
+  },
+  "launch": {
+    "tmuxSessionSuffix": "pi",
+    "mode": "bypass"
   }
 }
