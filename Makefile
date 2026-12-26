@@ -6,7 +6,13 @@ SHELLCHECK_IMAGE := koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66
 export NODE_IMAGE SHELLCHECK_IMAGE
 export CHECK_TIMEOUT_SECONDS CHECK_MEMORY CHECK_SCRATCH_SIZE CHECK_WORK_SIZE CHECK_TMP_SIZE
 
-.PHONY: check
+.PHONY: check check-configuration
 
 check:
 	@./tests/container/check-stock
+
+# The configuration job's container isolates this route and holds the sibling checkouts.
+check-configuration:
+	npm ci --ignore-scripts --no-audit --no-fund --maxsockets=1
+	npm run init
+	npm run check

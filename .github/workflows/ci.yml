@@ -34,8 +34,11 @@ jobs:
     timeout-minutes: 10
     container:
       image: node:24.24.0
-      # Root needs DAC_OVERRIDE to write the host-owned runner state directory.
-      options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --cap-add DAC_OVERRIDE --security-opt no-new-privileges
+      # Run as the host runner user (uid 1001) so bind-mounted workspace and runner state stay writable without root.
+      options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --security-opt no-new-privileges --user 1001:1001
+    env:
+      # The container user has no passwd entry, so give tools a writable home like the stock containers do.
+      HOME: /tmp
     steps:
       - name: Checkout workspace
         uses: actions/checkout@v7.0.1
@@ -126,15 +129,7 @@ jobs:
             git -C "$directory" remote set-head origin main
           done
 
-      - name: Install Coordination Kit
-        working-directory: pi-workspace
-        run: npm ci --ignore-scripts --no-audit --no-fund --maxsockets=1
-
       # check needs the link to this workspace that init writes in each sibling.
-      - name: Link the checkouts
-        working-directory: pi-workspace
-        run: npx --no-install coordination-kit init
-
       - name: Check workspace configuration
         working-directory: pi-workspace
-        run: npm run check
+        run: make check-configuration

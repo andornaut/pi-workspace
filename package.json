@@ -4,7 +4,9 @@
   "scripts": {
     "check": "coordination-kit check",
     "format": "prettier --write .",
+    "init": "coordination-kit init",
     "lint": "prettier --check .",
+    "lint:markdown": "markdownlint-cli2",
     "start": "coordination-kit session start",
     "stop": "coordination-kit session stop --all",
     "prepare": "husky"
