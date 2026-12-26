@@ -45,7 +45,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      # workspace-kit check reads every sibling at ../NAME. Set
+      # coordination-kit check reads every sibling at ../NAME. Set
       # WORKSPACE_READ_TOKEN to a read-only token when a sibling is private.
       - name: Checkout pi-roam-context-autocompact
         uses: actions/checkout@v7.0.1
@@ -126,9 +126,14 @@ jobs:
             git -C "$directory" remote set-head origin main
           done
 
-      - name: Install workspace kits
+      - name: Install Coordination Kit
         working-directory: pi-workspace
         run: npm ci --ignore-scripts --no-audit --no-fund --maxsockets=1
+
+      # check needs the link to this workspace that init writes in each sibling.
+      - name: Link the checkouts
+        working-directory: pi-workspace
+        run: npx --no-install coordination-kit init
 
       - name: Check workspace configuration
         working-directory: pi-workspace

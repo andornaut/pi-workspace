@@ -1,14 +1,12 @@
 # Pi Workspace
 
 Pi Workspace coordinates the Pi CLI and Pi Roam projects below and runs on
-[Workspace Kit](https://github.com/andornaut/workspace-kit) and
 [Coordination Kit](https://github.com/andornaut/coordination-kit).
 
-| You want                                                         | Install                                |
-| ---------------------------------------------------------------- | -------------------------------------- |
-| One project whose agents track work, messages and decisions      | Coordination Kit                       |
-| Several projects run together, with their agent sessions in tmux | **Coordination Kit and Workspace Kit** |
-| Scheduled, checked delivery as well                              | add Delivery Kit to either             |
+| You want                                                    | Install          |
+| ----------------------------------------------------------- | ---------------- |
+| Agents that track work, messages and decisions, run in tmux | Coordination Kit |
+| Scheduled, checked delivery as well                         | add Delivery Kit |
 
 ## Projects
 
@@ -43,7 +41,9 @@ npm run format                               # write Prettier formatting
 npm run lint                                 # check Prettier formatting
 ```
 
-Workspace Kit's
-[getting started](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/getting-started.md)
-and [operations](https://github.com/andornaut/workspace-kit/blob/main/docs/guides/operations.md)
+After an update of Coordination Kit, restart the Pi Roam server with `pi-roam restart`, because it keeps the old plugin.
+
+Coordination Kit's
+[getting started](https://github.com/andornaut/coordination-kit/blob/main/docs/guides/getting-started.md)
+and [running sessions](https://github.com/andornaut/coordination-kit/blob/main/docs/guides/run-sessions.md)
 cover sessions.
