@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     container:
-      image: node:24.24.0
+      image: node:26.15.1
       # Run as the host runner user (uid 1001) so bind-mounted workspace and runner state stay writable without root.
       options: --cpus 4 --memory 4g --ulimit nofile=256:256 --cap-drop ALL --security-opt no-new-privileges --user 1001:1001
     env:
