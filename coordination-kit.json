@@ -44,6 +44,10 @@
   },
   "launch": {
     "tmuxSessionSuffix": "pi",
-    "mode": "bypass"
+    "harnesses": {
+      "claude": {
+        "remoteControl": false
+      }
+    }
   }
 }
