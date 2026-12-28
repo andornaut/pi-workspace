@@ -12,7 +12,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v0.47.0/coordination-kit-0.47.0.tgz",
+    "@andornaut/coordination-kit": "https://github.com/andornaut/coordination-kit/releases/download/v0.48.0/coordination-kit-0.48.0.tgz",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "markdownlint-cli2": "0.25.0",
