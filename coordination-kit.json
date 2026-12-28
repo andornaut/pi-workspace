@@ -40,6 +40,10 @@
     "pi-vibe-acp": {
       "short": "acp",
       "path": "../pi-vibe-acp"
+    },
+    "pi-roam-question-notifications": {
+      "short": "question",
+      "path": "../pi-roam-question-notifications"
     }
   },
   "launch": {
