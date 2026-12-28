@@ -122,6 +122,14 @@ jobs:
           token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
           persist-credentials: false
 
+      - name: Checkout pi-roam-question-notifications
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: andornaut/pi-roam-question-notifications
+          path: pi-roam-question-notifications
+          token: ${{ secrets.WORKSPACE_READ_TOKEN || github.token }}
+          persist-credentials: false
+
       # Coordination Kit resolves each default branch through origin/HEAD.
       - name: Set default branch refs
         run: |
