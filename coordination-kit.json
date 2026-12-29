@@ -21,10 +21,6 @@
       "short": "whisper",
       "path": "../pi-roam-whisper-dictation"
     },
-    "pi-roam-plugin-settings": {
-      "short": "settings",
-      "path": "../pi-roam-plugin-settings"
-    },
     "pi-roam-pi-sync": {
       "short": "sync",
       "path": "../pi-roam-pi-sync"
