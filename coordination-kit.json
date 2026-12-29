@@ -43,7 +43,6 @@
     }
   },
   "launch": {
-    "tmuxSessionSuffix": "pi",
     "harnesses": {
       "claude": {
         "remoteControl": false
