@@ -40,6 +40,10 @@
     "pi-roam-question-notifications": {
       "short": "question",
       "path": "../pi-roam-question-notifications"
+    },
+    "pi-mistral-image-limit": {
+      "short": "mistral",
+      "path": "../pi-mistral-image-limit"
     }
   },
   "launch": {
