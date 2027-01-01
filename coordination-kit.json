@@ -45,7 +45,7 @@
   "launch": {
     "harnesses": {
       "claude": {
-        "remoteControl": false
+        "remoteControl": true
       }
     }
   }
